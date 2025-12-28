@@ -1,0 +1,151 @@
+# ===========================================================================
+# Vishal Dubey Portfolio - robots.txt
+# ===========================================================================
+# Last Updated: 2025
+# Contact: vdubey8511@gmail.com
+# ===========================================================================
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+Disallow: /test/
+Disallow: /cgi-bin/
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+
+# ===========================================================================
+# Sitemap Location
+# ===========================================================================
+Sitemap: https://vishaldubey.com/sitemap.xml
+
+# ===========================================================================
+# Search Engine Directives
+# ===========================================================================
+
+# Allow all major search engines
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 1
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 2
+
+User-agent: YandexBot
+Allow: /
+Crawl-delay: 2
+
+# ===========================================================================
+# Block Bad Bots
+# ===========================================================================
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: MauiBot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+# ===========================================================================
+# Development & Testing Instructions
+# ===========================================================================
+
+# Block staging/development environments
+User-agent: *
+Disallow: /staging/
+Disallow: /dev/
+Disallow: /development/
+Disallow: /test-site/
+
+# ===========================================================================
+# Crawl Rate Limiting (Prevent Server Overload)
+# ===========================================================================
+# Adjust based on your hosting plan
+# Recommended: 1-2 seconds delay for shared hosting
+
+Crawl-delay: 1
+
+# ===========================================================================
+# JavaScript & CSS Files (Allow crawling for proper rendering)
+# ===========================================================================
+Allow: /styles.css
+Allow: /script.js
+Allow: /*.css$
+Allow: /*.js$
+
+# ===========================================================================
+# Image Files (Allow crawling for image search)
+# ===========================================================================
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.png$
+Allow: /*.gif$
+Allow: /*.svg$
+Allow: /*.webp$
+
+# ===========================================================================
+# Document Files (Allow crawling for document search)
+# ===========================================================================
+Allow: /*.pdf$
+Allow: /*.doc$
+Allow: /*.docx$
+Allow: /*.ppt$
+Allow: /*.pptx$
+
+# ===========================================================================
+# Clean URLs & Parameters
+# ===========================================================================
+# Clean query parameters that don't change content
+# This prevents duplicate content issues
+
+Clean-param: ref / 
+Clean-param: source /
+Clean-param: utm_source /
+Clean-param: utm_medium /
+Clean-param: utm_campaign /
+Clean-param: fbclid /
+Clean-param: gclid /
+
+# ===========================================================================
+# Host Directive (Preferred Domain)
+# ===========================================================================
+# Uncomment and set your preferred domain
+# Host: vishaldubey.com
+
+# ===========================================================================
+# Notes for Future Expansion:
+# ===========================================================================
+# 1. If you add a blog: Allow: /blog/
+# 2. If you add a contact form: Allow form submission paths
+# 3. If you add authentication: Disallow private areas
+# 4. Update sitemap location if domain changes

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+    
+    <!-- 
+        Vishal Dubey Portfolio Sitemap
+        Generated: 2025
+        Last Modified: Current date
+    -->
+    
+    <!-- Home Page - Highest Priority -->
+    <url>
+        <loc>https://vishaldubey.com/</loc>
+        <lastmod>2025-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>1.0</priority>
+    </url>
+    
+    <!-- 
+        Note: Single Page Application (SPA) Sections
+        Since this is a single-page portfolio, we include anchor links for important sections
+        This helps search engines understand the content structure
+    -->
+    
+    <!-- About Section -->
+    <url>
+        <loc>https://vishaldubey.com/#about</loc>
+        <lastmod>2025-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <!-- Skills Section -->
+    <url>
+        <loc>https://vishaldubey.com/#skills</loc>
+        <lastmod>2025-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <!-- Projects Section -->
+    <url>
+        <loc>https://vishaldubey.com/#projects</loc>
+        <lastmod>2025-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <!-- Coding Profiles Section -->
+    <url>
+        <loc>https://vishaldubey.com/#coding</loc>
+        <lastmod>2025-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <!-- Contact Section -->
+    <url>
+        <loc>https://vishaldubey.com/#contact</loc>
+        <lastmod>2025-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <!-- 
+        External Resources (Optional but good for SEO context)
+        These are important pages that should be associated with your portfolio
+    -->
+    
+    <!-- GitHub Profile -->
+    <url>
+        <loc>https://github.com/Vishal-Dubey18</loc>
+        <lastmod>2025-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <!-- LinkedIn Profile -->
+    <url>
+        <loc>https://linkedin.com/in/vishal-dubey-a5268b31b</loc>
+        <lastmod>2025-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <!-- LeetCode Profile -->
+    <url>
+        <loc>https://leetcode.com/u/Vishal_Dubey2003</loc>
+        <lastmod>2025-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    
+    <!-- 
+        Important Project URLs (from your GitHub)
+        These show search engines your active development work
+    -->
+    
+    <!-- AI Code Analyzer Project -->
+    <url>
+        <loc>https://github.com/Vishal-Dubey18/CODE_ANALYZER</loc>
+        <lastmod>2025-05-01</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <!-- Task Manager App Project -->
+    <url>
+        <loc>https://github.com/Vishal-Dubey18/PROJECT_MERN</loc>
+        <lastmod>2025-05-01</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <!-- Smart Tracking System Project -->
+    <url>
+        <loc>https://github.com/Vishal-Dubey18/WORK_TRAINING/tree/main/PROJECT/SMART_TRACKING_SYSTEM</loc>
+        <lastmod>2025-01-01</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <!-- Mini RAG Project -->
+    <url>
+        <loc>https://github.com/Vishal-Dubey18/mini-rag-project</loc>
+        <lastmod>2025-01-01</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    
+    <!-- 
+        Static Resources (for future expansion)
+        If you add blog posts, case studies, or project details pages
+    -->
+    
+    <!-- Resume PDF (if publicly accessible) -->
+    <url>
+        <loc>https://vishaldubey.com/resume.pdf</loc>
+        <lastmod>2025-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    
+</urlset>
